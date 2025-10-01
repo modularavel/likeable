@@ -226,3 +226,9 @@ MIT License
 ## Support
 
 For issues, questions, or contributions, please visit the GitHub repository.
+
+## Testing
+
+```bash
+composer test
+```
